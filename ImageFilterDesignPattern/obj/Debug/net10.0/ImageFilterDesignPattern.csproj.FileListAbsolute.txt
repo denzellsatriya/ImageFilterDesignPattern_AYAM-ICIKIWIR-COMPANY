@@ -1,0 +1,15 @@
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\bin\Debug\net10.0\ImageFilterDesignPattern.exe
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\bin\Debug\net10.0\ImageFilterDesignPattern.deps.json
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\bin\Debug\net10.0\ImageFilterDesignPattern.runtimeconfig.json
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\bin\Debug\net10.0\ImageFilterDesignPattern.dll
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\bin\Debug\net10.0\ImageFilterDesignPattern.pdb
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.GeneratedMSBuildEditorConfig.editorconfig
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.AssemblyInfoInputs.cache
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.AssemblyInfo.cs
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.csproj.CoreCompileInputs.cache
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.sourcelink.json
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.dll
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\refint\ImageFilterDesignPattern.dll
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.pdb
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ImageFilterDesignPattern.genruntimeconfig.cache
+D:\DENZELL\TELKOM\SEMESTER 4\KPL\ImageFilterDesignPattern\ImageFilterDesignPattern\obj\Debug\net10.0\ref\ImageFilterDesignPattern.dll
